@@ -252,7 +252,9 @@ testdisk.sh     About / demo screenshot builds
 
 ## Credits and license
 
-**SysMon** was written by **Paul Seibert**, © 2026 **Desert Palms Software**.
+**SysMon** was written by **Paul Seibert**, © 2026 **Desert Palms Software**. It is the
+partner of [Oasis](https://github.com/PaulSeibert/amiga-oasis), the two-pane file manager, and
+[Dowser](https://github.com/PaulSeibert/amiga-dowser), the disk inspector and rescue tool.
 
 SysMon is **freeware**. See [LICENSE](LICENSE) for the terms. In short: free to use and to
 copy unchanged, including on Aminet, cover disks and collections; no warranty.
@@ -260,6 +262,15 @@ copy unchanged, including on Aminet, cover disks and collections; no warranty.
 Built with [bebbo's amiga-gcc](https://github.com/bebbo/amiga-gcc) and libnix,
 [amitools](https://github.com/cnvogelg/amitools), and tested in [WinUAE](https://www.winuae.net/).
 Amiga is a trademark of its respective owner.
+
+### More from Desert Palms Software
+
+- [Oasis](https://github.com/PaulSeibert/amiga-oasis) - two-pane file manager (Aminet `util/dir/oasisfm`)
+- [Dowser](https://github.com/PaulSeibert/amiga-dowser) - disk inspector and rescue tool (Aminet `disk/salv/dowser`)
+- [Rubiksaver](https://github.com/PaulSeibert/amiga-rubik-screensaver) - self-scrambling cube screensaver (Aminet `util/blank/rubiksaver`)
+- [Saddle](https://github.com/PaulSeibert/amiga-saddle) - rotating wireframe saddle demo (Aminet `demo/misc/saddle`)
+
+Everything above is freeware for the classic Amiga, Kickstart 1.3 and up.
 
 <p align="center">
   <img src="docs/media/dps_logo_amiga.png" alt="Desert Palms Software" width="144"><br>
